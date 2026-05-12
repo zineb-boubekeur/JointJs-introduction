@@ -1,0 +1,50 @@
+pour faire du react faut l'installer sur le projet et pour le jointjs pareil
+
+
+
+ regarder si c'est possible de reselectionner le lien (done)
+
+
+ la deselection de l'item apres l'avoir posé(done)
+
+
+faut ajouter les composants de base que j'avais add au debut (done)
+
+
+
+
+code refactoring (done)
+
+annulation (done)
+
+rajouter la selection du lien avec les composant as if it was one element(done partiellement) (done au final c t une seule ligne de code (embed))
+
+
+le fait de pouvoir recoller un lien avec le bus apres l'avoir posé (important) (done partiellement)
+
+rajouter les champs obligatoires (done)
+
+
+bouton annulation apres creation element avec bus (done)
+
+
+pas permetttre de relier des elements avec pas meme tension (done)
+
+faut definir les ports 
+src/
+├── components/
+│   └── Toolbar.tsx         # le menu avec les icônes
+├── graph/
+│   ├── setupPaper.ts       # création du graph et paper
+│   ├── handlers.ts         # tous les paper.on(...)
+│   ├── drops.ts            # logique du onDrop
+│   └── busTools.ts         # les handles resize du bus
+├── assets/
+│   ├── bus.png
+│   └── generateur.png
+└── Index.tsx               # composant principal allégé
+
+
+Le bus est un composant sur lequel peuvent être connectés d’autres composants.
+Tous les composants connectés au bus doivent avoir la même tension, sinon une erreur devra être
+affichée (voir section formulaire) pour ça du coup faut recup les reponses des formulaires avant 
